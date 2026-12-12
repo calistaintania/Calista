@@ -1,6 +1,7 @@
 // Mengambil elemen tombol menu dan daftar menu mobile berdasarkan ID
-const menuBtn = document.getElementById("menuBtn");
+const menuBtn = document.getElementById("menu btn");
 const mobileMenu = document.getElementById("mobileMenu");
+document.getElementById("year").textContent = new Date().getFullYear()
 
 // 1. Buka / tutup menu mobile saat tombol diklik
 menuBtn.addEventListener("click", function () {
@@ -18,3 +19,4 @@ mobileLinks.forEach(function (link) {
 // =========================================================
 // Tulis kode JavaScript tambahan kamu di bawah baris ini
 // =========================================================
+  

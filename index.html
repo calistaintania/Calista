@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Nama Kamu] — Portofolio</title>
+  <title><div Calista=""></div> — Portofolio</title>
 
   <!-- Tailwind CSS (Play CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -20,14 +20,15 @@
 
 <!-- TIPS KREASI: Ganti bg-white dan text-gray-800 sesuai tema warna favoritmu -->
 
-<body class="bg-white text-gray-800">
+<body class="bg-blue-200 text-blue-600">
+
 
   <!-- ==================== 1. NAVBAR ==================== -->
   <header class="sticky top-0 z-50 bg-white border-b border-gray-300">
     <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
 
       <!-- Nama / Logo -->
-      <a href="#home" class="font-bold text-lg">[Nama Kamu]</a>
+      <a href="#home" class="font-bold text-lg">Lista</a>
 
       <!-- Menu Navbar Mode Desktop -->
       <nav class="hidden md:flex gap-6 text-sm">
@@ -62,45 +63,50 @@
 
       <!-- Teks Perkenalan -->
       <div>
-        <p class="text-sm text-gray-500 mb-2">Halo, perkenalkan saya</p>
-        <h1 class="text-3xl md:text-4xl font-bold mb-3">[Nama Lengkap Kamu]</h1>
-        <p class="text-gray-600 mb-6">
-          [Tulis deskripsi singkat tentang dirimu, misalnya jurusan kuliah dan bidang yang sedang dipelajari.]
+        <p class="text-sm text-blue-800 mb-2">Halo, perkenalkan saya</p>
+        <h1 class="text-3xl md:text-4xl font-bold mb-3">Calista Intania Rahma Fitri Asti</h1>
+        <p class="text-blue-400 mb-6">
+          D3 Keuangan dan Perbankan, Akuntansi 
         </p>
 
         <!-- Tombol Aksi (TIPS: Ganti bg-gray-800 ke warna favoritmu, misal bg-blue-600) -->
         <div class="flex flex-wrap gap-3">
-          <a href="#projects" class="bg-gray-800 text-white px-4 py-2 rounded text-sm">
+          <a href="#projects" class="bg-blue-400 text-white px-4 py-2 rounded text-sm">
             Lihat Project
           </a>
-          <a href="assets/CV_LabibFauzi_Software_Workshop.pdf" target="_blank" rel="noopener noreferrer"
-            class="border border-gray-400 px-4 py-2 rounded text-sm">
+          <a href="assets/Calista Intania R.F.A_CV (1) - Calista Intania.pdf" target="_blank" rel="noopener noreferrer"
+            class="border border-blue-600 px-4 py-2 rounded text-sm">
             Buka CV
           </a>
+           <button  id="sapa" onclick="alert('halo')"
+            class="border border-blue-600 px-4 py-2 rounded text-sm">
+            sapa
+           </button>
         </div>
       </div>
 
       <!-- Contoh Implementasi Foto Profil (Ganti file profil.jpeg di folder assets dengan fotomu) -->
       <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto bg-gray-100 rounded-2xl overflow-hidden flex items-center justify-center">
-        <img src="assets/photo-profile.jpg" alt="Foto Profil" class="w-full h-full object-cover">
+        <img src="assets/WhatsApp Image 2026-12-11 at 19.39.49.jpeg" alt="Foto Profil" class="w-full h-full object-cover">
       </div>
 
     </section>
 
 
     <!-- ==================== 3. TENTANG SAYA (ABOUT) ==================== -->
-    <section id="about" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
+    <section id="about" class="bg-blue-300 border-y border-red-200 
+
+   py-14 px-4">
       <div class="max-w-3xl mx-auto text-center">
         <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
-        <p class="text-gray-600 leading-relaxed">
-          [Ceritakan lebih lengkap tentang dirimu di sini: asal kampus/sekolah, program studi, hobi, organisasi yang
-          diikuti, serta ketertarikanmu di dunia teknologi.]
+        <p class="text-blue-500 leading-relaxed">
+          Saya merupakan mahasiswa D3 Keuangan dan Perbankan, Jurusan Akuntansi, Politeknik Negeri Semarang. Saya memiliki ketertarikan pada bidang akuntansi, manajemen keuangan, analisis data, dan operasional perbankan.
+
         </p>
       </div>
     </section>
 
-
-    <!-- ==================== 4. PENGALAMAN / PENDIDIKAN ==================== -->
+    <!-- ==================== 4. PENGALAMAN / PENDIDIKAN ================== -->
     <section id="experience" class="max-w-3xl mx-auto py-14 px-4">
       <h2 class="text-2xl font-bold text-center mb-8">Pengalaman dan Pendidikan</h2>
 
@@ -108,9 +114,9 @@
         <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag div -->
         <!-- Item 1 -->
         <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">[Tahun Mulai - Tahun Selesai]</p>
-          <h3 class="font-semibold text-lg">[Nama Kampus / Organisasi 1]</h3>
-          <p class="text-sm text-gray-600 mt-1">[Deskripsi singkat jurusan, kegiatan, atau peran kamu.]</p>
+          <p class="text-xs text-gray-800"></p> 2022-2023
+          <h3 class="font-semibold text-lg">Politeknik Negeri Semarang </h3>
+          <p class="text-sm text-gray-600 mt-1">Akuntansi, D3 Keuangan dan Perbankan</p>
         </div>
 
         <!-- Item 2 -->
@@ -124,16 +130,17 @@
 
 
     <!-- ==================== 5. SKILLS ==================== -->
-    <section id="skills" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
+    <section id="skills" class="bg-blue-300 border-y border-gray-200 py-14 px-4">
       <div class="max-w-3xl mx-auto text-center">
         <h2 class="text-2xl font-bold mb-6">Skills</h2>
 
         <!-- Daftar Badge Skill (copy-paste tag span untuk menambah skill) -->
         <div class="flex flex-wrap justify-center gap-3">
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 1: HTML]</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 2: CSS]</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 3: JavaScript]</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">[Skill 4: Desain /
+          <span class="px-4 py-1.5 border border-blue-600 rounded-full bg-blue-200
+      text-sm">Skill 1:excle </span>
+          <span class="px-4 py-1.5 border border-blue-600 rounded-full bg-blue-200 text-sm">[Skill 2: CSS]</span>
+          <span class="px-4 py-1.5 border border-blue-600 rounded-full bg-blue-200 text-sm">[Skill 3: JavaScript]</span>
+          <span class="px-4 py-1.5 border border-blue-600 rounded-full bg-blue-200 text-sm">[Skill 4: Desain /
             Lainnya]</span>
         </div>
       </div>
@@ -181,20 +188,20 @@
 
 
   <!-- ==================== 7. KONTAK & FOOTER ==================== -->
-  <footer id="contact" class="bg-gray-100 border-t border-gray-300 py-10 px-4 text-center">
+  <footer id="contact" class="bg-blue-100 border-t border-gray-300 py-10 px-4 text-center">
     <div class="max-w-3xl mx-auto">
       <h2 class="text-xl font-bold mb-2">Kontak Saya</h2>
-      <p class="text-sm text-gray-600 mb-5">[Jangan ragu menghubungi saya melalui tautan di bawah ini]</p>
+      <p class="text-sm text-blue-400 mb-5">[Jangan ragu menghubungi saya melalui tautan di bawah ini]</p>
 
       <!-- Link Sosial Media / Kontak -->
       <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold mb-6">
         <a href="mailto:emailkamu@gmail.com" class="hover:underline">Email</a>
-        <a href="https://wa.me/6281234567890" target="_blank" class="hover:underline">WhatsApp</a>
-        <a href="https://instagram.com/username_kamu" target="_blank" class="hover:underline">Instagram</a>
-        <a href="https://github.com/username_kamu" target="_blank" class="hover:underline">GitHub</a>
+        <a href="https://wa.me/6282230688335" target="_blank" class="hover:underline">WhatsApp</a>
+        <a href="https://instagram.com/list.xyz" target="_blank" class="hover:underline">Instagram</a>
+        <a href="https://github.com/calistaintania" target="_blank" class="hover:underline">GitHub</a>
       </div>
 
-      <p class="text-xs text-gray-500">
+      <p class="text-xs text-blue">
         © <span id="year">2025</span> [Nama Kamu]. Dibuat pada Training Basic Software PCC.
       </p>
     </div>
